@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TSA Portfolio | Team ID 21669</title>
+    <style>
+      :root {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --surface-hover: #273549;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --accent-dark: #0284c7;
+        --geo: #10b981;
+        --data: #8b5cf6;
+        --vgd: #f59e0b;
+        --border: #334155;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+        background-color: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        padding: 2rem 1rem 4rem;
+      }
+
+      .container {
+        max-width: 1050px;
+        margin: 0 auto;
+      }
+
+      header {
+        text-align: center;
+        padding: 2.5rem 1.5rem;
+        background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        margin-bottom: 2.5rem;
+      }
+
+      .team-badge {
+        display: inline-block;
+        background: rgba(56, 189, 248, 0.15);
+        color: var(--accent);
+        font-weight: 600;
+        font-size: 0.85rem;
+        padding: 0.3rem 0.85rem;
+        border-radius: 999px;
+        margin-bottom: 0.75rem;
+        letter-spacing: 0.04em;
+      }
+
+      h1 {
+        font-size: 2.25rem;
+        margin-bottom: 0.5rem;
+        letter-spacing: -0.02em;
+      }
+
+      header p {
+        color: var(--muted);
+        max-width: 650px;
+        margin: 0 auto 1.5rem;
+        font-size: 1.05rem;
+      }
+
+      .storymap-btn {
+        display: inline-block;
+        background-color: var(--accent);
+        color: #0f172a;
+        font-weight: 700;
+        text-decoration: none;
+        padding: 0.75rem 1.5rem;
+        border-radius: 8px;
+        transition:
+          transform 0.15s ease,
+          background-color 0.15s ease;
+      }
+
+      .storymap-btn:hover {
+        background-color: #7dd3fc;
+        transform: translateY(-2px);
+      }
+
+      section {
+        margin-bottom: 2.75rem;
+      }
+
+      .section-title {
+        font-size: 1.35rem;
+        margin-bottom: 1rem;
+        padding-bottom: 0.5rem;
+        border-bottom: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+      }
+
+      .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        display: inline-block;
+      }
+
+      .dot.geo {
+        background-color: var(--geo);
+      }
+      .dot.data {
+        background-color: var(--data);
+      }
+      .dot.vgd {
+        background-color: var(--vgd);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1.25rem;
+      }
+
+      .card {
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        transition:
+          transform 0.15s ease,
+          border-color 0.15s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-3px);
+        border-color: var(--accent);
+      }
+
+      .tag {
+        display: inline-block;
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        padding: 0.2rem 0.6rem;
+        border-radius: 6px;
+        margin-bottom: 0.75rem;
+        width: fit-content;
+      }
+
+      .tag.geo {
+        background: rgba(16, 185, 129, 0.15);
+        color: #34d399;
+      }
+      .tag.data {
+        background: rgba(139, 92, 246, 0.15);
+        color: #a78bfa;
+      }
+      .tag.vgd {
+        background: rgba(245, 158, 11, 0.15);
+        color: #fbbf24;
+      }
+
+      .card h3 {
+        font-size: 1.15rem;
+        margin-bottom: 0.5rem;
+        line-height: 1.35;
+      }
+
+      .card p {
+        color: var(--muted);
+        font-size: 0.92rem;
+        margin-bottom: 1.25rem;
+      }
+
+      .pdf-link {
+        display: inline-block;
+        text-align: center;
+        background-color: rgba(255, 255, 255, 0.06);
+        color: var(--text);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.9rem;
+        padding: 0.6rem 1rem;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        transition:
+          background-color 0.15s ease,
+          border-color 0.15s ease;
+      }
+
+      .pdf-link:hover {
+        background-color: var(--accent-dark);
+        border-color: var(--accent);
+        color: #ffffff;
+      }
+
+      footer {
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.85rem;
+        margin-top: 3rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--border);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="team-badge">TSA COMPETITIVE PORTFOLIO • TEAM ID: 21669</div>
+        <h1>Geospatial, Data Science &amp; Game Design</h1>
+        <p>
+          Archive of State and National Technology Student Association (TSA)
+          research portfolios, spatial analyses, and interactive projects.
+        </p>
+        <!-- Replace # below with your published ArcGIS StoryMap URL -->
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="storymap-btn"
+        >
+          Explore Interactive ArcGIS StoryMap →
+        </a>
+      </header>
+
+      <!-- GEOSPATIAL TECHNOLOGY -->
+      <section>
+        <h2 class="section-title">
+          <span class="dot geo"></span> Geospatial Technology
+        </h2>
+        <div class="grid">
+          <div class="card">
+            <div>
+              <span class="tag geo">State &amp; Nationals • 2026</span>
+              <h3>
+                Why Some Neighborhoods Burn Hotter: Urban Heat Hotspots in
+                Charlotte County
+              </h3>
+              <p>
+                Landsat 8 thermal imagery and land-use overlay analysis
+                examining impervious surfaces, building density, and green space
+                across Charlotte County, FL.
+              </p>
+            </div>
+            <a
+              href="https://adiwarr.github.io/TSA_portfolio/TSA_State_Geospatial_Project_Portfolio_2026.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pdf-link"
+            >
+              View Portfolio PDF ↗
+            </a>
+          </div>
+
+          <div class="card">
+            <div>
+              <span class="tag geo">Nationals • 2025</span>
+              <h3>
+                Mapping Storm Surge Vulnerability &amp; Adaptive Evacuation in
+                Charlotte County
+              </h3>
+              <p>
+                NOAA SLOSH surge modeling, CDC Social Vulnerability Index (SVI),
+                and evacuation route bottleneck analysis following Hurricanes
+                Helene and Milton.
+              </p>
+            </div>
+            <a
+              href="https://adiwarr.github.io/TSA_portfolio/TSA_Geospatial_Project_Portfolio_Nationals_2025.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pdf-link"
+            >
+              View Portfolio PDF ↗
+            </a>
+          </div>
+
+          <div class="card">
+            <div>
+              <span class="tag geo">State • 2024–2025</span>
+              <h3>
+                Major Hurricanes in Florida (1992–2024): Understanding Tracks
+                &amp; Impacts
+              </h3>
+              <p>
+                Three-decade spatial and economic assessment of major Florida
+                hurricane landfalls, hazard evacuation zones, and regional
+                intensity trends.
+              </p>
+            </div>
+            <a
+              href="https://adiwarr.github.io/TSA_portfolio/TSA_State_Geospatial_Project_Portfolio_24-25.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pdf-link"
+            >
+              View Portfolio PDF ↗
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- DATA SCIENCE & ANALYTICS -->
+      <section>
+        <h2 class="section-title">
+          <span class="dot data"></span> Data Science &amp; Analytics
+        </h2>
+        <div class="grid">
+          <div class="card">
+            <div>
+              <span class="tag data">Nationals • 2026</span>
+              <h3>
+                Red Tide, Weather &amp; Short-Term Rental Performance in Siesta
+                Key (2021–2025)
+              </h3>
+              <p>
+                60-month statistical correlation and regression study
+                integrating FWC red tide monitoring, NOAA climate records,
+                AirROI rental metrics, and county TDT revenue.
+              </p>
+            </div>
+            <a
+              href="https://adiwarr.github.io/TSA_portfolio/TSA_Data%20Science%20and%20Analytics%20Portfolio_Nationals_2026.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pdf-link"
+            >
+              View Portfolio PDF ↗
+            </a>
+          </div>
+
+          <div class="card">
+            <div>
+              <span class="tag data">State • 2026</span>
+              <h3>
+                Red Tide, Weather &amp; Short-Term Rental Performance in Siesta
+                Key (State Edition)
+              </h3>
+              <p>
+                State competition edition analyzing environmental drivers,
+                seasonal temperature cycles, and lodging economics across Siesta
+                Key and Sarasota County.
+              </p>
+            </div>
+            <a
+              href="https://adiwarr.github.io/TSA_portfolio/TSA-State_Data%20Science%20and%20Analytics%20Portfolio_TeamID_21669.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pdf-link"
+            >
+              View Portfolio PDF ↗
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIDEO GAME DESIGN -->
+      <section>
+        <h2 class="section-title">
+          <span class="dot vgd"></span> Video Game Design (VGD)
+        </h2>
+        <div class="grid">
+          <div class="card">
+            <div>
+              <span class="tag vgd">Nationals • 2025</span>
+              <h3>STEM Laboratories (Team ID: 21669-1)</h3>
+              <p>
+                Cooperative multiplayer Unity puzzle game for ages 7–12
+                featuring custom C# mechanics, science/math/engineering rooms,
+                and original audio assets.
+              </p>
+            </div>
+            <a
+              href="https://adiwarr.github.io/TSA_portfolio/TSA_VGD_Project_Portfolio_Nationals_2025.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pdf-link"
+            >
+              View Portfolio PDF ↗
+            </a>
+          </div>
+
+          <div class="card">
+            <div>
+              <span class="tag vgd">State • 2024–2025</span>
+              <h3>STEM Laboratories — State Portfolio (Team ID: 21669-1)</h3>
+              <p>
+                State competition documentation covering gameplay controls,
+                level progression, storyboards, custom assets, and development
+                worklogs.
+              </p>
+            </div>
+            <a
+              href="https://adiwarr.github.io/TSA_portfolio/TSA_VGD%20Portfolio%20State%2024-25.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pdf-link"
+            >
+              View Portfolio PDF ↗
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <footer></footer>
+    </div>
+  </body>
+</html>
