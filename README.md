@@ -1,6 +1,6 @@
 # My TSA Portfolio
 
-This is the area for storing all TSA portfolios.
+This is the area for storing all TSA portfolios and project related materials.
 
 ## Geospatial Technology
 * [Geospatial Project Portfolio – State 2025–2025](https://adiwarr.github.io/TSA_portfolio/TSA_State_Geospatial_Project_Portfolio_24-25.pdf)
